@@ -1,0 +1,6 @@
+23:21:56 **** Incremental Build of configuration Debug for project WS2812_App ****
+make all 
+make: Nothing to be done for 'all'.
+
+23:21:56 Build Finished (took 207ms)
+

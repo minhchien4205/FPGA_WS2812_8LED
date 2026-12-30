@@ -1,0 +1,72 @@
+version = "1.0";
+clients =
+(
+	{ client_name = "project"; 
+		rules = (
+			{
+				context="software_version_and_target_device";
+				xml_map="software_version_and_target_device";
+				html_map="software_version_and_target_device";
+				html_format="UserEnvStyle";
+			},
+			{
+				context="user_environment";
+				xml_map="user_environment";
+				html_map="user_environment";
+				html_format="UserEnvStyle";
+			}
+		);
+     },
+	{ client_name = "sdk"; 
+		rules = (
+			{
+				context="sdk\\\\hardware/1797530768922";
+				xml_map="sdk\\\\hardware/1797530768922";
+				html_map="sdk\\\\hardware/1797530768922";
+				html_format="UnisimStatsStyle";
+			},
+			{
+				context="sdk\\\\bsp/1797530829982";
+				xml_map="sdk\\\\bsp/1797530829982";
+				html_map="sdk\\\\bsp/1797530829982";
+				html_format="UnisimStatsStyle";
+			},
+			{
+				context="sdk\\\\application/1797530836599";
+				xml_map="sdk\\\\application/1797530836599";
+				html_map="sdk\\\\application/1797530836599";
+				html_format="UnisimStatsStyle";
+			},
+			{
+				context="sdk\\\\bsp/1797530923974";
+				xml_map="sdk\\\\bsp/1797530923974";
+				html_map="sdk\\\\bsp/1797530923974";
+				html_format="UnisimStatsStyle";
+			},
+			{
+				context="sdk\\\\application/1797530964306";
+				xml_map="sdk\\\\application/1797530964306";
+				html_map="sdk\\\\application/1797530964306";
+				html_format="UnisimStatsStyle";
+			},
+			{
+				context="sdk\\\\bsp/1797531147786";
+				xml_map="sdk\\\\bsp/1797531147786";
+				html_map="sdk\\\\bsp/1797531147786";
+				html_format="UnisimStatsStyle";
+			},
+			{
+				context="sdk\\\\application/1797531149244";
+				xml_map="sdk\\\\application/1797531149244";
+				html_map="sdk\\\\application/1797531149244";
+				html_format="UnisimStatsStyle";
+			},
+			{
+				context="sdk\\\\bsp/1797531258402";
+				xml_map="sdk\\\\bsp/1797531258402";
+				html_map="sdk\\\\bsp/1797531258402";
+				html_format="UnisimStatsStyle";
+			}
+		);
+     }
+);

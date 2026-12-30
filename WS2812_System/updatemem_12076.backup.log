@@ -1,0 +1,19 @@
+#-----------------------------------------------------------
+# updatemem v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# 
+# Start of session at: Thu Dec 24 16:40:06 2026
+# Process ID: 12076
+# Current directory: C:/Users/PC/Vivado_project/WS2812_System
+# Command line: updatemem.exe -mode batch -source C:/Xilinx/SDK/2018.3/scripts/updatemem/main.tcl -notrace -tclargs -meminfo C:/Users/PC/Vivado_project/WS2812_System/WS2812_System.sdk/design_1_wrapper_hw_platform_0/design_1_wrapper.mmi -data C:/Xilinx/SDK/2018.3/data/embeddedsw/lib/microblaze/mb_bootloop_le.elf -proc design_1_i/microblaze_0 -bit C:/Users/PC/Vivado_project/WS2812_System/WS2812_System.sdk/design_1_wrapper_hw_platform_0/design_1_wrapper.bit -out C:/Users/PC/Vivado_project/WS2812_System/WS2812_System.sdk/design_1_wrapper_hw_platform_0/download.bit -force
+# Log file: C:/Users/PC/Vivado_project/WS2812_System/updatemem.log
+# Journal file: C:/Users/PC/Vivado_project/WS2812_System\updatemem.jou
+#-----------------------------------------------------------
+source C:/Xilinx/SDK/2018.3/scripts/updatemem/main.tcl -notrace
+ Loading bitfile C:/Users/PC/Vivado_project/WS2812_System/WS2812_System.sdk/design_1_wrapper_hw_platform_0/design_1_wrapper.bit
+Loading data files...
+Updating memory content...
+Creating bitstream...
+Writing bitstream C:/Users/PC/Vivado_project/WS2812_System/WS2812_System.sdk/design_1_wrapper_hw_platform_0/download.bit...
+  update_mem: Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 514.848 ; gain = 429.980
+INFO: [Common 17-206] Exiting updatemem at Thu Dec 24 16:40:12 2026...

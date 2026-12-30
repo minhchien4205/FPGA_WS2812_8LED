@@ -1,0 +1,17 @@
+#-----------------------------------------------------------
+# Vivado v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Wed Dec 30 16:06:47 2026
+# Process ID: 17952
+# Current directory: C:/Users/PC/Vivado_project/WS2812_System
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent40300 C:\Users\PC\Vivado_project\WS2812_System\WS2812_System.xpr
+# Log file: C:/Users/PC/Vivado_project/WS2812_System/vivado.log
+# Journal file: C:/Users/PC/Vivado_project/WS2812_System\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/PC/Vivado_project/WS2812_System/WS2812_System.xpr
+update_compile_order -fileset sources_1
+ipx::edit_ip_in_project -upgrade true -name ws2812_v1_0_project -directory C:/Users/PC/Vivado_project/WS2812_System/WS2812_System.tmp/ws2812_v1_0_project c:/Users/PC/Vivado_project/ip_repo/ws2812_1.0/component.xml
+update_compile_order -fileset sources_1
+close_project

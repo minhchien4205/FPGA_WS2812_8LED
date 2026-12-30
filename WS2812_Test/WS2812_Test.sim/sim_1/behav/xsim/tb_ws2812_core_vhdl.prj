@@ -1,0 +1,7 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../WS2812_Test.srcs/sources_1/new/ws2812_core.vhd" \
+"../../../../WS2812_Test.srcs/sim_1/new/tb_ws2812_core.vhd" \
+
+# Do not sort compile order
+nosort

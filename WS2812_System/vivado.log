@@ -1,0 +1,30 @@
+#-----------------------------------------------------------
+# Vivado v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Wed Dec 30 16:06:47 2026
+# Process ID: 17952
+# Current directory: C:/Users/PC/Vivado_project/WS2812_System
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent40300 C:\Users\PC\Vivado_project\WS2812_System\WS2812_System.xpr
+# Log file: C:/Users/PC/Vivado_project/WS2812_System/vivado.log
+# Journal file: C:/Users/PC/Vivado_project/WS2812_System\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/PC/Vivado_project/WS2812_System/WS2812_System.xpr
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/PC/Vivado_project/ip_repo'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2018.3/data/ip'.
+open_project: Time (s): cpu = 00:00:10 ; elapsed = 00:00:08 . Memory (MB): peak = 768.938 ; gain = 145.887
+update_compile_order -fileset sources_1
+ipx::edit_ip_in_project -upgrade true -name ws2812_v1_0_project -directory C:/Users/PC/Vivado_project/WS2812_System/WS2812_System.tmp/ws2812_v1_0_project c:/Users/PC/Vivado_project/ip_repo/ws2812_1.0/component.xml
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2018.3/data/ip'.
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/PC/Vivado_project/ip_repo'.
+INFO: [IP_Flow 19-795] Syncing license key meta-data
+ipx::edit_ip_in_project: Time (s): cpu = 00:00:07 ; elapsed = 00:00:06 . Memory (MB): peak = 1378.039 ; gain = 0.000
+update_compile_order -fileset sources_1
+close_project

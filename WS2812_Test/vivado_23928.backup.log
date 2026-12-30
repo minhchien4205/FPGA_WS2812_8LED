@@ -1,0 +1,23 @@
+#-----------------------------------------------------------
+# Vivado v2018.3 (64-bit)
+# SW Build 2405991 on Thu Dec  6 23:38:27 MST 2018
+# IP Build 2404404 on Fri Dec  7 01:43:56 MST 2018
+# Start of session at: Mon Dec 28 23:06:12 2026
+# Process ID: 23928
+# Current directory: C:/Users/PC/Vivado_project/WS2812_Test
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent37776 C:\Users\PC\Vivado_project\WS2812_Test\WS2812_Test.xpr
+# Log file: C:/Users/PC/Vivado_project/WS2812_Test/vivado.log
+# Journal file: C:/Users/PC/Vivado_project/WS2812_Test\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/PC/Vivado_project/WS2812_Test/WS2812_Test.xpr
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/PC/Vivado_project/ip_repo/ws2812_1.0'.
+WARNING: [IP_Flow 19-2207] Repository 'c:/Users/PC/Vivado_project/ip_repo/ws2812_1.0' already exists; ignoring attempt to add it again.
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/PC/Vivado_project/ip_repo/ws2812_1.0'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2018.3/data/ip'.
+update_compile_order -fileset sources_1
+exit
+INFO: [Common 17-206] Exiting Vivado at Tue Dec 29 00:16:15 2026...
